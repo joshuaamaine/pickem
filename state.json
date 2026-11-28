@@ -1307,9 +1307,9 @@
      "home": "PIT",
      "kickoff": "2026-11-27T20:00:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "PIT",
+     "as": 5,
+     "hs": 27,
      "fid": null
     },
     {
