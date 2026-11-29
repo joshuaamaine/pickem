@@ -5,7 +5,7 @@
  "league": [
   {
    "name": "Josh Maine",
-   "team": "Mario Needs a Miracle"
+   "team": "13 points..."
   },
   {
    "name": "Patrick Brown",
@@ -17,15 +17,15 @@
   },
   {
    "name": "Johnny Paredez",
-   "team": "J11"
+   "team": "Throbby Robby's #2"
   },
   {
    "name": "Mario Sevilla",
-   "team": "Mario Needs a Miracle"
+   "team": "I Wipe My Own Ass"
   },
   {
    "name": "Candice Brown",
-   "team": "Baby Dak Ribs"
+   "team": "Here To Beat Josh"
   },
   {
    "name": "Scott Mann",
@@ -1318,9 +1318,9 @@
      "home": "CIN",
      "kickoff": "2026-11-29T18:00:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "CIN",
+     "as": 9,
+     "hs": 19,
      "fid": null
     },
     {
@@ -1329,9 +1329,9 @@
      "home": "HOU",
      "kickoff": "2026-11-29T18:00:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "HOU",
+     "as": 23,
+     "hs": 26,
      "fid": null
     },
     {
@@ -1340,9 +1340,9 @@
      "home": "IND",
      "kickoff": "2026-11-29T18:00:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "NYG",
+     "as": 34,
+     "hs": 30,
      "fid": null
     },
     {
@@ -1351,9 +1351,9 @@
      "home": "MIA",
      "kickoff": "2026-11-29T18:00:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "NYJ",
+     "as": 23,
+     "hs": 12,
      "fid": null
     },
     {
@@ -1362,9 +1362,9 @@
      "home": "MIN",
      "kickoff": "2026-11-29T18:00:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "MIN",
+     "as": 14,
+     "hs": 28,
      "fid": null
     },
     {
@@ -1373,9 +1373,9 @@
      "home": "JAC",
      "kickoff": "2026-11-29T18:00:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "JAC",
+     "as": 20,
+     "hs": 37,
      "fid": null
     },
     {
