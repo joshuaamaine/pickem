@@ -1384,9 +1384,9 @@
      "home": "LAC",
      "kickoff": "2026-11-29T21:05:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "NE",
+     "as": 35,
+     "hs": 10,
      "fid": null
     },
     {
@@ -1395,9 +1395,9 @@
      "home": "ARI",
      "kickoff": "2026-11-29T21:25:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "WAS",
+     "as": 27,
+     "hs": 17,
      "fid": null
     },
     {
@@ -1406,9 +1406,9 @@
      "home": "SF",
      "kickoff": "2026-11-29T21:25:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "SF",
+     "as": 17,
+     "hs": 20,
      "fid": null
     },
     {
@@ -1417,9 +1417,9 @@
      "home": "CLE",
      "kickoff": "2026-11-30T01:20:00Z",
      "slot": "SNF",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "LV",
+     "as": 16,
+     "hs": 13,
      "fid": null
     },
     {
