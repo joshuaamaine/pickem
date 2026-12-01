@@ -1,7 +1,7 @@
 {
  "v": 1,
  "season": 2026,
- "currentWeek": 12,
+ "currentWeek": 13,
  "league": [
   {
    "name": "Josh Maine",
@@ -1255,7 +1255,7 @@
    "week": 12,
    "byes": [],
    "tiebreaker": "g16",
-   "mnfTotal": null,
+   "mnfTotal": 58,
    "games": [
     {
      "id": "g1",
@@ -1428,9 +1428,9 @@
      "home": "TB",
      "kickoff": "2026-12-01T01:15:00Z",
      "slot": "MNF",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "CAR",
+     "as": 38,
+     "hs": 20,
      "fid": null
     }
    ],
@@ -1442,6 +1442,174 @@
      "tb": null
     }
    }
+  },
+  "13": {
+   "week": 13,
+   "byes": [
+    "BAL",
+    "IND",
+    "LV",
+    "NYJ"
+   ],
+   "tiebreaker": "g14",
+   "mnfTotal": null,
+   "games": [
+    {
+     "id": "g1",
+     "away": "KC",
+     "home": "LA",
+     "kickoff": "2026-12-04T01:15:00Z",
+     "slot": "TNF",
+     "winner": null,
+     "as": null,
+     "hs": null,
+     "fid": null
+    },
+    {
+     "id": "g2",
+     "away": "SF",
+     "home": "NYG",
+     "kickoff": "2026-12-06T18:00:00Z",
+     "slot": "",
+     "winner": null,
+     "as": null,
+     "hs": null,
+     "fid": null
+    },
+    {
+     "id": "g3",
+     "away": "DET",
+     "home": "ATL",
+     "kickoff": "2026-12-06T18:00:00Z",
+     "slot": "",
+     "winner": null,
+     "as": null,
+     "hs": null,
+     "fid": null
+    },
+    {
+     "id": "g4",
+     "away": "JAC",
+     "home": "CHI",
+     "kickoff": "2026-12-06T18:00:00Z",
+     "slot": "",
+     "winner": null,
+     "as": null,
+     "hs": null,
+     "fid": null
+    },
+    {
+     "id": "g5",
+     "away": "CIN",
+     "home": "CLE",
+     "kickoff": "2026-12-06T18:00:00Z",
+     "slot": "",
+     "winner": null,
+     "as": null,
+     "hs": null,
+     "fid": null
+    },
+    {
+     "id": "g6",
+     "away": "GB",
+     "home": "NO",
+     "kickoff": "2026-12-06T18:00:00Z",
+     "slot": "",
+     "winner": null,
+     "as": null,
+     "hs": null,
+     "fid": null
+    },
+    {
+     "id": "g7",
+     "away": "LAC",
+     "home": "TB",
+     "kickoff": "2026-12-06T18:00:00Z",
+     "slot": "",
+     "winner": null,
+     "as": null,
+     "hs": null,
+     "fid": null
+    },
+    {
+     "id": "g8",
+     "away": "WAS",
+     "home": "TEN",
+     "kickoff": "2026-12-06T18:00:00Z",
+     "slot": "",
+     "winner": null,
+     "as": null,
+     "hs": null,
+     "fid": null
+    },
+    {
+     "id": "g9",
+     "away": "PHI",
+     "home": "ARI",
+     "kickoff": "2026-12-06T21:05:00Z",
+     "slot": "",
+     "winner": null,
+     "as": null,
+     "hs": null,
+     "fid": null
+    },
+    {
+     "id": "g10",
+     "away": "MIA",
+     "home": "DEN",
+     "kickoff": "2026-12-06T21:05:00Z",
+     "slot": "",
+     "winner": null,
+     "as": null,
+     "hs": null,
+     "fid": null
+    },
+    {
+     "id": "g11",
+     "away": "CAR",
+     "home": "MIN",
+     "kickoff": "2026-12-06T21:25:00Z",
+     "slot": "",
+     "winner": null,
+     "as": null,
+     "hs": null,
+     "fid": null
+    },
+    {
+     "id": "g12",
+     "away": "BUF",
+     "home": "NE",
+     "kickoff": "2026-12-06T21:25:00Z",
+     "slot": "",
+     "winner": null,
+     "as": null,
+     "hs": null,
+     "fid": null
+    },
+    {
+     "id": "g13",
+     "away": "HOU",
+     "home": "PIT",
+     "kickoff": "2026-12-07T01:20:00Z",
+     "slot": "SNF",
+     "winner": null,
+     "as": null,
+     "hs": null,
+     "fid": null
+    },
+    {
+     "id": "g14",
+     "away": "DAL",
+     "home": "SEA",
+     "kickoff": "2026-12-08T01:15:00Z",
+     "slot": "MNF",
+     "winner": null,
+     "as": null,
+     "hs": null,
+     "fid": null
+    }
+   ],
+   "picks": {}
   }
  }
 }
