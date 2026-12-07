@@ -1471,9 +1471,9 @@
      "home": "NYG",
      "kickoff": "2026-12-06T18:00:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "SF",
+     "as": 33,
+     "hs": 23,
      "fid": null
     },
     {
@@ -1482,9 +1482,9 @@
      "home": "ATL",
      "kickoff": "2026-12-06T18:00:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "DET",
+     "as": 20,
+     "hs": 12,
      "fid": null
     },
     {
@@ -1493,9 +1493,9 @@
      "home": "CHI",
      "kickoff": "2026-12-06T18:00:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "CHI",
+     "as": 9,
+     "hs": 27,
      "fid": null
     },
     {
@@ -1504,9 +1504,9 @@
      "home": "CLE",
      "kickoff": "2026-12-06T18:00:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "CLE",
+     "as": 10,
+     "hs": 27,
      "fid": null
     },
     {
@@ -1515,9 +1515,9 @@
      "home": "NO",
      "kickoff": "2026-12-06T18:00:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "GB",
+     "as": 33,
+     "hs": 20,
      "fid": null
     },
     {
@@ -1526,9 +1526,9 @@
      "home": "TB",
      "kickoff": "2026-12-06T18:00:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "TB",
+     "as": 12,
+     "hs": 20,
      "fid": null
     },
     {
@@ -1537,9 +1537,9 @@
      "home": "TEN",
      "kickoff": "2026-12-06T18:00:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "TEN",
+     "as": 20,
+     "hs": 27,
      "fid": null
     },
     {
@@ -1548,9 +1548,9 @@
      "home": "ARI",
      "kickoff": "2026-12-06T21:05:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "ARI",
+     "as": 38,
+     "hs": 39,
      "fid": null
     },
     {
@@ -1559,9 +1559,9 @@
      "home": "DEN",
      "kickoff": "2026-12-06T21:05:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "DEN",
+     "as": 10,
+     "hs": 41,
      "fid": null
     },
     {
@@ -1570,9 +1570,9 @@
      "home": "MIN",
      "kickoff": "2026-12-06T21:25:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "MIN",
+     "as": 17,
+     "hs": 30,
      "fid": null
     },
     {
@@ -1581,9 +1581,9 @@
      "home": "NE",
      "kickoff": "2026-12-06T21:25:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "NE",
+     "as": 24,
+     "hs": 26,
      "fid": null
     },
     {
@@ -1592,9 +1592,9 @@
      "home": "PIT",
      "kickoff": "2026-12-07T01:20:00Z",
      "slot": "SNF",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "PIT",
+     "as": 10,
+     "hs": 13,
      "fid": null
     },
     {
