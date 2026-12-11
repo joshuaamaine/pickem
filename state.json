@@ -1626,9 +1626,9 @@
      "home": "NE",
      "kickoff": "2026-12-11T01:15:00Z",
      "slot": "TNF",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "MIN",
+     "as": 10,
+     "hs": 9,
      "fid": null
     },
     {
