@@ -71,7 +71,12 @@
      "winner": "TB",
      "as": 24,
      "hs": 16,
-     "fid": "2b3761cb-3c86-43de-89d9-85175f844221"
+     "fid": "2b3761cb-3c86-43de-89d9-85175f844221",
+     "ml": {
+      "TB": 277,
+      "DAL": -345
+     },
+     "mlEst": true
     },
     {
      "id": "g2",
@@ -82,7 +87,12 @@
      "winner": "JAC",
      "as": 17,
      "hs": 19,
-     "fid": "b635ddd1-4827-4593-ae8f-f41ae2f8914f"
+     "fid": "b635ddd1-4827-4593-ae8f-f41ae2f8914f",
+     "ml": {
+      "PHI": 225,
+      "JAC": -274
+     },
+     "mlEst": true
     },
     {
      "id": "g3",
@@ -93,7 +103,11 @@
      "winner": "NYJ",
      "as": 12,
      "hs": 17,
-     "fid": "0dcb9746-710f-4098-a343-052a8775e1a1"
+     "fid": "0dcb9746-710f-4098-a343-052a8775e1a1",
+     "ml": {
+      "CLE": 110,
+      "NYJ": -128
+     }
     },
     {
      "id": "g4",
@@ -104,7 +118,11 @@
      "winner": "GB",
      "as": 7,
      "hs": 31,
-     "fid": "27a9734c-e16b-4cdb-bbea-219e1fdd4e82"
+     "fid": "27a9734c-e16b-4cdb-bbea-219e1fdd4e82",
+     "ml": {
+      "CHI": -125,
+      "GB": 105
+     }
     },
     {
      "id": "g5",
@@ -115,7 +133,11 @@
      "winner": "CIN",
      "as": 31,
      "hs": 24,
-     "fid": "43b7f22a-6ec3-4889-95c1-2bf6e73cc001"
+     "fid": "43b7f22a-6ec3-4889-95c1-2bf6e73cc001",
+     "ml": {
+      "CIN": -345,
+      "MIA": 275
+     }
     },
     {
      "id": "g6",
@@ -126,7 +148,11 @@
      "winner": "NE",
      "as": 17,
      "hs": 45,
-     "fid": "b0526a78-3312-4b2f-81c8-78f7f111e6cc"
+     "fid": "b0526a78-3312-4b2f-81c8-78f7f111e6cc",
+     "ml": {
+      "LV": 176,
+      "NE": -192
+     }
     },
     {
      "id": "g7",
@@ -137,7 +163,11 @@
      "winner": "MIN",
      "as": 23,
      "hs": 13,
-     "fid": "b5342080-45c9-4a98-9481-71911bd7243e"
+     "fid": "b5342080-45c9-4a98-9481-71911bd7243e",
+     "ml": {
+      "MIN": -118,
+      "NO": 102
+     }
     },
     {
      "id": "g8",
@@ -148,7 +178,11 @@
      "winner": "HOU",
      "as": 26,
      "hs": 3,
-     "fid": "ce58e59b-35df-4791-8621-2c27729b7684"
+     "fid": "ce58e59b-35df-4791-8621-2c27729b7684",
+     "ml": {
+      "HOU": -345,
+      "TEN": 275
+     }
     },
     {
      "id": "g9",
@@ -159,7 +193,11 @@
      "winner": "TIE",
      "as": 27,
      "hs": 27,
-     "fid": "f8631e9a-5dcc-4fe9-b976-95d7d7ff88ff"
+     "fid": "f8631e9a-5dcc-4fe9-b976-95d7d7ff88ff",
+     "ml": {
+      "NYG": 154,
+      "WAS": -166
+     }
     },
     {
      "id": "g10",
@@ -170,7 +208,11 @@
      "winner": "PIT",
      "as": 22,
      "hs": 34,
-     "fid": "f8bc7d01-2875-40e7-8f12-011f4578c5e2"
+     "fid": "f8bc7d01-2875-40e7-8f12-011f4578c5e2",
+     "ml": {
+      "IND": 116,
+      "PIT": -135
+     }
     },
     {
      "id": "g11",
@@ -181,7 +223,11 @@
      "winner": "DEN",
      "as": 23,
      "hs": 17,
-     "fid": "324b456d-c876-4915-a5f8-ee615c15267e"
+     "fid": "324b456d-c876-4915-a5f8-ee615c15267e",
+     "ml": {
+      "DEN": -185,
+      "LAC": 156
+     }
     },
     {
      "id": "g12",
@@ -192,7 +238,11 @@
      "winner": "DET",
      "as": 45,
      "hs": 21,
-     "fid": "75c9c362-28c1-4ee2-9c58-71fe6cb5ff76"
+     "fid": "75c9c362-28c1-4ee2-9c58-71fe6cb5ff76",
+     "ml": {
+      "DET": -225,
+      "ARI": 198
+     }
     },
     {
      "id": "g13",
@@ -203,7 +253,11 @@
      "winner": "SF",
      "as": 32,
      "hs": 29,
-     "fid": "8e291712-9e42-4ecb-ae24-960630d31f56"
+     "fid": "8e291712-9e42-4ecb-ae24-960630d31f56",
+     "ml": {
+      "SF": 138,
+      "SEA": -148
+     }
     },
     {
      "id": "g14",
@@ -214,7 +268,11 @@
      "winner": "BAL",
      "as": 30,
      "hs": 23,
-     "fid": "5adb9d2a-71db-428d-bf07-cc3c2dae21ec"
+     "fid": "5adb9d2a-71db-428d-bf07-cc3c2dae21ec",
+     "ml": {
+      "BAL": 130,
+      "ATL": -155
+     }
     },
     {
      "id": "g15",
@@ -225,7 +283,11 @@
      "winner": "BUF",
      "as": 37,
      "hs": 34,
-     "fid": "14c154e2-155a-412e-aae5-4d3ac12b487b"
+     "fid": "14c154e2-155a-412e-aae5-4d3ac12b487b",
+     "ml": {
+      "BUF": 135,
+      "LA": -152
+     }
     }
    ],
    "picks": {}
@@ -250,7 +312,12 @@
      "winner": "DEN",
      "as": 14,
      "hs": 17,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "SEA": -165,
+      "DEN": 139
+     },
+     "mlEst": true
     },
     {
      "id": "g2",
@@ -261,7 +328,11 @@
      "winner": "HOU",
      "as": 34,
      "hs": 31,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "HOU": 124,
+      "JAC": -148
+     }
     },
     {
      "id": "g3",
@@ -272,7 +343,11 @@
      "winner": "CHI",
      "as": 31,
      "hs": 23,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "CHI": -118,
+      "ATL": -102
+     }
     },
     {
      "id": "g4",
@@ -283,7 +358,11 @@
      "winner": "CLE",
      "as": 10,
      "hs": 13,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "BAL": -166,
+      "CLE": 140
+     }
     },
     {
      "id": "g5",
@@ -294,7 +373,11 @@
      "winner": "TEN",
      "as": 26,
      "hs": 20,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "TEN": 270,
+      "IND": -340
+     }
     },
     {
      "id": "g6",
@@ -305,7 +388,11 @@
      "winner": "NO",
      "as": 34,
      "hs": 27,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "NO": -110,
+      "NYG": -110
+     }
     },
     {
      "id": "g7",
@@ -316,7 +403,11 @@
      "winner": "NE",
      "as": 19,
      "hs": 26,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "NYJ": 270,
+      "NE": -340
+     }
     },
     {
      "id": "g8",
@@ -327,7 +418,11 @@
      "winner": "CAR",
      "as": 25,
      "hs": 14,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "CAR": -166,
+      "PHI": 140
+     }
     },
     {
      "id": "g9",
@@ -338,7 +433,11 @@
      "winner": "PIT",
      "as": 26,
      "hs": 19,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "PIT": -148,
+      "TB": 124
+     }
     },
     {
      "id": "g10",
@@ -349,7 +448,11 @@
      "winner": "ARI",
      "as": 18,
      "hs": 16,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "ARI": 525,
+      "LA": -750
+     }
     },
     {
      "id": "g11",
@@ -360,7 +463,11 @@
      "winner": "KC",
      "as": 6,
      "hs": 22,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "LAC": 350,
+      "KC": -455
+     }
     },
     {
      "id": "g12",
@@ -371,7 +478,11 @@
      "winner": "BUF",
      "as": 33,
      "hs": 30,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "BUF": -225,
+      "LV": 185
+     }
     },
     {
      "id": "g13",
@@ -382,7 +493,11 @@
      "winner": "GB",
      "as": 13,
      "hs": 23,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "DAL": -102,
+      "GB": -118
+     }
     },
     {
      "id": "g14",
@@ -393,7 +508,11 @@
      "winner": "SF",
      "as": 17,
      "hs": 23,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "WAS": 350,
+      "SF": -455
+     }
     }
    ],
    "picks": {}
@@ -418,7 +537,12 @@
      "winner": "CHI",
      "as": 24,
      "hs": 30,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "NE": 139,
+      "CHI": -165
+     },
+     "mlEst": true
     },
     {
      "id": "g2",
@@ -429,7 +553,12 @@
      "winner": "PIT",
      "as": 16,
      "hs": 10,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "PIT": -177,
+      "NO": 149
+     },
+     "mlEst": true
     },
     {
      "id": "g3",
@@ -440,7 +569,11 @@
      "winner": "ATL",
      "as": 20,
      "hs": 29,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "SF": -148,
+      "ATL": 124
+     }
     },
     {
      "id": "g4",
@@ -451,7 +584,11 @@
      "winner": "CIN",
      "as": 35,
      "hs": 13,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "CIN": -118,
+      "BAL": -102
+     }
     },
     {
      "id": "g5",
@@ -462,7 +599,11 @@
      "winner": "TB",
      "as": 43,
      "hs": 13,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "TB": 130,
+      "CAR": -155
+     }
     },
     {
      "id": "g6",
@@ -473,7 +614,11 @@
      "winner": "NYG",
      "as": 27,
      "hs": 21,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "NYG": 380,
+      "HOU": -500
+     }
     },
     {
      "id": "g7",
@@ -484,7 +629,11 @@
      "winner": "MIN",
      "as": 10,
      "hs": 16,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "IND": 235,
+      "MIN": -290
+     }
     },
     {
      "id": "g8",
@@ -495,7 +644,11 @@
      "winner": "MIA",
      "as": 28,
      "hs": 25,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "MIA": 190,
+      "NYJ": -230
+     }
     },
     {
      "id": "g9",
@@ -506,7 +659,11 @@
      "winner": "CLE",
      "as": 27,
      "hs": 24,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "CLE": -135,
+      "TEN": 114
+     }
     },
     {
      "id": "g10",
@@ -517,7 +674,11 @@
      "winner": "DEN",
      "as": 30,
      "hs": 16,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "DEN": -230,
+      "ARI": 190
+     }
     },
     {
      "id": "g11",
@@ -528,7 +689,11 @@
      "winner": "DET",
      "as": 17,
      "hs": 20,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "GB": 150,
+      "DET": -180
+     }
     },
     {
      "id": "g12",
@@ -539,7 +704,11 @@
      "winner": "LA",
      "as": 35,
      "hs": 21,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "LA": -180,
+      "LV": 150
+     }
     },
     {
      "id": "g13",
@@ -550,7 +719,11 @@
      "winner": "SEA",
      "as": 3,
      "hs": 20,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "KC": 124,
+      "SEA": -148
+     }
     },
     {
      "id": "g14",
@@ -561,7 +734,11 @@
      "winner": "DAL",
      "as": 38,
      "hs": 21,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "DAL": -218,
+      "PHI": 180
+     }
     }
    ],
    "picks": {}
@@ -586,7 +763,12 @@
      "winner": "GB",
      "as": 19,
      "hs": 27,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "CAR": 149,
+      "GB": -177
+     },
+     "mlEst": true
     },
     {
      "id": "g2",
@@ -597,7 +779,11 @@
      "winner": "BUF",
      "as": 10,
      "hs": 36,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "BAL": 142,
+      "BUF": -170
+     }
     },
     {
      "id": "g3",
@@ -608,7 +794,11 @@
      "winner": "CIN",
      "as": 36,
      "hs": 43,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "TEN": 490,
+      "CIN": -675
+     }
     },
     {
      "id": "g4",
@@ -619,7 +809,11 @@
      "winner": "ARI",
      "as": 33,
      "hs": 30,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "ARI": 250,
+      "DAL": -310
+     }
     },
     {
      "id": "g5",
@@ -630,7 +824,11 @@
      "winner": "DET",
      "as": 15,
      "hs": 19,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "MIN": 142,
+      "DET": -170
+     }
     },
     {
      "id": "g6",
@@ -641,7 +839,11 @@
      "winner": "JAC",
      "as": 7,
      "hs": 42,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "IND": 380,
+      "JAC": -500
+     }
     },
     {
      "id": "g7",
@@ -652,7 +854,11 @@
      "winner": "LV",
      "as": 38,
      "hs": 33,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "LV": 102,
+      "NYJ": -122
+     }
     },
     {
      "id": "g8",
@@ -663,7 +869,11 @@
      "winner": "PIT",
      "as": 6,
      "hs": 27,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "CLE": 160,
+      "PIT": -192
+     }
     },
     {
      "id": "g9",
@@ -674,7 +884,11 @@
      "winner": "TB",
      "as": 0,
      "hs": 16,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "ATL": 114,
+      "TB": -135
+     }
     },
     {
      "id": "g10",
@@ -685,7 +899,11 @@
      "winner": "LA",
      "as": 9,
      "hs": 24,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "LAC": 225,
+      "LA": -278
+     }
     },
     {
      "id": "g11",
@@ -696,7 +914,11 @@
      "winner": "DEN",
      "as": 24,
      "hs": 28,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "KC": -118,
+      "DEN": -102
+     }
     },
     {
      "id": "g12",
@@ -707,7 +929,11 @@
      "winner": "NE",
      "as": 24,
      "hs": 19,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "NE": -325,
+      "MIA": 260
+     }
     },
     {
      "id": "g13",
@@ -718,7 +944,11 @@
      "winner": "WAS",
      "as": 10,
      "hs": 27,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "PHI": 210,
+      "WAS": -258
+     }
     },
     {
      "id": "g14",
@@ -729,7 +959,11 @@
      "winner": "CHI",
      "as": 34,
      "hs": 17,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "CHI": 142,
+      "SEA": -170
+     }
     }
    ],
    "picks": {}
@@ -752,7 +986,11 @@
      "winner": "JAC",
      "as": 33,
      "hs": 10,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "JAC": -500,
+      "BAL": 380
+     }
     },
     {
      "id": "g2",
@@ -763,7 +1001,11 @@
      "winner": "CIN",
      "as": 34,
      "hs": 17,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "CIN": -162,
+      "ATL": 136
+     }
     },
     {
      "id": "g3",
@@ -774,7 +1016,11 @@
      "winner": "DEN",
      "as": 26,
      "hs": 21,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "DEN": -148,
+      "CAR": 124
+     }
     },
     {
      "id": "g4",
@@ -785,7 +1031,11 @@
      "winner": "DAL",
      "as": 27,
      "hs": 23,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "DAL": -225,
+      "IND": 185
+     }
     },
     {
      "id": "g5",
@@ -796,7 +1046,11 @@
      "winner": "KC",
      "as": 12,
      "hs": 35,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "NYJ": 400,
+      "KC": -535
+     }
     },
     {
      "id": "g6",
@@ -807,7 +1061,11 @@
      "winner": "DET",
      "as": 19,
      "hs": 9,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "DET": -310,
+      "MIA": 250
+     }
     },
     {
      "id": "g7",
@@ -818,7 +1076,11 @@
      "winner": "NO",
      "as": 22,
      "hs": 23,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "CLE": 140,
+      "NO": -166
+     }
     },
     {
      "id": "g8",
@@ -829,7 +1091,11 @@
      "winner": "NYG",
      "as": 19,
      "hs": 11,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "NYG": -162,
+      "PHI": 136
+     }
     },
     {
      "id": "g9",
@@ -840,7 +1106,11 @@
      "winner": "LA",
      "as": 20,
      "hs": 13,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "LA": -238,
+      "WAS": 195
+     }
     },
     {
      "id": "g10",
@@ -851,7 +1121,11 @@
      "winner": "HOU",
      "as": 44,
      "hs": 22,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "HOU": -245,
+      "LAC": 200
+     }
     },
     {
      "id": "g11",
@@ -862,7 +1136,11 @@
      "winner": "SF",
      "as": 17,
      "hs": 38,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "LV": 370,
+      "SF": -485
+     }
     },
     {
      "id": "g12",
@@ -873,7 +1151,11 @@
      "winner": "GB",
      "as": 45,
      "hs": 27,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "GB": 142,
+      "NE": -170
+     }
     },
     {
      "id": "g13",
@@ -884,7 +1166,11 @@
      "winner": "SEA",
      "as": 3,
      "hs": 17,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "ARI": 350,
+      "SEA": -455
+     }
     },
     {
      "id": "g14",
@@ -895,7 +1181,11 @@
      "winner": "CHI",
      "as": 24,
      "hs": 27,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "TB": 220,
+      "CHI": -270
+     }
     },
     {
      "id": "g15",
@@ -906,7 +1196,11 @@
      "winner": "BUF",
      "as": 23,
      "hs": 6,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "BUF": -170,
+      "MIN": 142
+     }
     }
    ],
    "picks": {}
@@ -931,7 +1225,12 @@
      "winner": "WAS",
      "as": 24,
      "hs": 21,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "WAS": 130,
+      "NYG": -154
+     },
+     "mlEst": true
     },
     {
      "id": "g2",
@@ -942,7 +1241,12 @@
      "winner": "DET",
      "as": 10,
      "hs": 35,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "NE": 139,
+      "DET": -165
+     },
+     "mlEst": true
     },
     {
      "id": "g3",
@@ -953,7 +1257,11 @@
      "winner": "KC",
      "as": 35,
      "hs": 13,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "KC": -166,
+      "ATL": 140
+     }
     },
     {
      "id": "g4",
@@ -964,7 +1272,11 @@
      "winner": "CLE",
      "as": 24,
      "hs": 27,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "HOU": -238,
+      "CLE": 195
+     }
     },
     {
      "id": "g5",
@@ -975,7 +1287,11 @@
      "winner": "MIN",
      "as": 30,
      "hs": 10,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "MIN": 124,
+      "GB": -148
+     }
     },
     {
      "id": "g6",
@@ -986,7 +1302,11 @@
      "winner": "IND",
      "as": 22,
      "hs": 24,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "MIA": 180,
+      "IND": -218
+     }
     },
     {
      "id": "g7",
@@ -997,7 +1317,11 @@
      "winner": "CAR",
      "as": 20,
      "hs": 17,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "CAR": 114,
+      "NO": -135
+     }
     },
     {
      "id": "g8",
@@ -1008,7 +1332,11 @@
      "winner": "BUF",
      "as": 31,
      "hs": 12,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "BUF": -425,
+      "NYJ": 330
+     }
     },
     {
      "id": "g9",
@@ -1019,7 +1347,11 @@
      "winner": "JAC",
      "as": 40,
      "hs": 23,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "JAC": -750,
+      "TEN": 525
+     }
     },
     {
      "id": "g10",
@@ -1030,7 +1362,11 @@
      "winner": "LA",
      "as": 34,
      "hs": 6,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "LA": -500,
+      "ARI": 380
+     }
     },
     {
      "id": "g11",
@@ -1041,7 +1377,11 @@
      "winner": "SEA",
      "as": 21,
      "hs": 13,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "SEA": -305,
+      "LV": 245
+     }
     },
     {
      "id": "g12",
@@ -1052,7 +1392,11 @@
      "winner": "SF",
      "as": 46,
      "hs": 40,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "SF": -205,
+      "DAL": 170
+     }
     },
     {
      "id": "g13",
@@ -1063,7 +1407,11 @@
      "winner": "CIN",
      "as": 18,
      "hs": 38,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "PIT": 150,
+      "CIN": -180
+     }
     },
     {
      "id": "g14",
@@ -1074,7 +1422,11 @@
      "winner": "LAC",
      "as": 23,
      "hs": 20,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "LAC": 180,
+      "BAL": -218
+     }
     }
    ],
    "picks": {
@@ -1114,7 +1466,12 @@
      "winner": "HOU",
      "as": 3,
      "hs": 26,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "IND": 521,
+      "HOU": -731
+     },
+     "mlEst": true
     },
     {
      "id": "g2",
@@ -1125,7 +1482,11 @@
      "winner": "BUF",
      "as": 9,
      "hs": 26,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "MIA": 920,
+      "BUF": -1640
+     }
     },
     {
      "id": "g3",
@@ -1136,7 +1497,11 @@
      "winner": "CAR",
      "as": 33,
      "hs": 35,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "BAL": 126,
+      "CAR": -149
+     }
     },
     {
      "id": "g4",
@@ -1147,7 +1512,11 @@
      "winner": "CHI",
      "as": 13,
      "hs": 21,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "NO": 450,
+      "CHI": -610
+     }
     },
     {
      "id": "g5",
@@ -1158,7 +1527,11 @@
      "winner": "DAL",
      "as": 30,
      "hs": 51,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "TEN": 301,
+      "DAL": -378
+     }
     },
     {
      "id": "g6",
@@ -1169,7 +1542,11 @@
      "winner": "DET",
      "as": 21,
      "hs": 31,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "TB": 196,
+      "DET": -236
+     }
     },
     {
      "id": "g7",
@@ -1180,7 +1557,11 @@
      "winner": "KC",
      "as": 7,
      "hs": 34,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "ARI": 930,
+      "KC": -1660
+     }
     },
     {
      "id": "g8",
@@ -1191,7 +1572,11 @@
      "winner": "PHI",
      "as": 16,
      "hs": 19,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "PIT": -197,
+      "PHI": 165
+     }
     },
     {
      "id": "g9",
@@ -1202,7 +1587,11 @@
      "winner": "NYJ",
      "as": 27,
      "hs": 24,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "NYJ": 144,
+      "LAC": -171
+     }
     },
     {
      "id": "g10",
@@ -1213,7 +1602,11 @@
      "winner": "NYG",
      "as": 18,
      "hs": 23,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "JAC": -253,
+      "NYG": 209
+     }
     },
     {
      "id": "g11",
@@ -1224,7 +1617,11 @@
      "winner": "DEN",
      "as": 24,
      "hs": 38,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "LV": 455,
+      "DEN": -620
+     }
     },
     {
      "id": "g12",
@@ -1235,7 +1632,11 @@
      "winner": "SF",
      "as": 10,
      "hs": 35,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "MIN": 145,
+      "SF": -172
+     }
     },
     {
      "id": "g13",
@@ -1246,7 +1647,11 @@
      "winner": "WAS",
      "as": 20,
      "hs": 22,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "CIN": -298,
+      "WAS": 243
+     }
     }
    ],
    "picks": {}
@@ -1266,7 +1671,12 @@
      "winner": "LA",
      "as": 13,
      "hs": 26,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "GB": 130,
+      "LA": -154
+     },
+     "mlEst": true
     },
     {
      "id": "g2",
@@ -1277,7 +1687,12 @@
      "winner": "CHI",
      "as": 39,
      "hs": 35,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "CHI": -154,
+      "DET": 130
+     },
+     "mlEst": true
     },
     {
      "id": "g3",
@@ -1288,7 +1703,12 @@
      "winner": "PHI",
      "as": 39,
      "hs": 38,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "PHI": 297,
+      "DAL": -373
+     },
+     "mlEst": true
     },
     {
      "id": "g4",
@@ -1299,7 +1719,12 @@
      "winner": "BUF",
      "as": 10,
      "hs": 13,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "KC": 139,
+      "BUF": -165
+     },
+     "mlEst": true
     },
     {
      "id": "g5",
@@ -1310,7 +1735,12 @@
      "winner": "PIT",
      "as": 5,
      "hs": 27,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "DEN": -165,
+      "PIT": 139
+     },
+     "mlEst": true
     },
     {
      "id": "g6",
@@ -1321,7 +1751,11 @@
      "winner": "CIN",
      "as": 9,
      "hs": 19,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "NO": 417,
+      "CIN": -549
+     }
     },
     {
      "id": "g7",
@@ -1332,7 +1766,11 @@
      "winner": "HOU",
      "as": 23,
      "hs": 26,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "BAL": 268,
+      "HOU": -334
+     }
     },
     {
      "id": "g8",
@@ -1343,7 +1781,11 @@
      "winner": "NYG",
      "as": 34,
      "hs": 30,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "NYG": -263,
+      "IND": 218
+     }
     },
     {
      "id": "g9",
@@ -1354,7 +1796,11 @@
      "winner": "NYJ",
      "as": 23,
      "hs": 12,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "NYJ": -259,
+      "MIA": 213
+     }
     },
     {
      "id": "g10",
@@ -1365,7 +1811,11 @@
      "winner": "MIN",
      "as": 14,
      "hs": 28,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "ATL": 252,
+      "MIN": -310
+     }
     },
     {
      "id": "g11",
@@ -1376,7 +1826,11 @@
      "winner": "JAC",
      "as": 20,
      "hs": 37,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "TEN": 640,
+      "JAC": -970
+     }
     },
     {
      "id": "g12",
@@ -1387,7 +1841,11 @@
      "winner": "NE",
      "as": 35,
      "hs": 10,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "NE": -154,
+      "LAC": 130
+     }
     },
     {
      "id": "g13",
@@ -1398,7 +1856,11 @@
      "winner": "WAS",
      "as": 27,
      "hs": 17,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "WAS": -346,
+      "ARI": 278
+     }
     },
     {
      "id": "g14",
@@ -1409,7 +1871,11 @@
      "winner": "SF",
      "as": 17,
      "hs": 20,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "SEA": -121,
+      "SF": 103
+     }
     },
     {
      "id": "g15",
@@ -1420,7 +1886,11 @@
      "winner": "LV",
      "as": 16,
      "hs": 13,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "LV": 199,
+      "CLE": -241
+     }
     },
     {
      "id": "g16",
@@ -1431,7 +1901,11 @@
      "winner": "CAR",
      "as": 38,
      "hs": 20,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "CAR": 136,
+      "TB": -162
+     }
     }
    ],
    "picks": {
@@ -1463,7 +1937,12 @@
      "winner": "KC",
      "as": 17,
      "hs": 10,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "KC": -154,
+      "LA": 130
+     },
+     "mlEst": true
     },
     {
      "id": "g2",
@@ -1474,7 +1953,11 @@
      "winner": "SF",
      "as": 33,
      "hs": 23,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "SF": -360,
+      "NYG": 310
+     }
     },
     {
      "id": "g3",
@@ -1485,7 +1968,11 @@
      "winner": "DET",
      "as": 20,
      "hs": 12,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "DET": -249,
+      "ATL": 205
+     }
     },
     {
      "id": "g4",
@@ -1496,7 +1983,11 @@
      "winner": "CHI",
      "as": 9,
      "hs": 27,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "JAC": 154,
+      "CHI": -183
+     }
     },
     {
      "id": "g5",
@@ -1507,7 +1998,11 @@
      "winner": "CLE",
      "as": 10,
      "hs": 27,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "CIN": -339,
+      "CLE": 273
+     }
     },
     {
      "id": "g6",
@@ -1518,7 +2013,11 @@
      "winner": "GB",
      "as": 33,
      "hs": 20,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "GB": -331,
+      "NO": 267
+     }
     },
     {
      "id": "g7",
@@ -1529,7 +2028,11 @@
      "winner": "TB",
      "as": 12,
      "hs": 20,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "LAC": 275,
+      "TB": -342
+     }
     },
     {
      "id": "g8",
@@ -1540,7 +2043,11 @@
      "winner": "TEN",
      "as": 20,
      "hs": 27,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "WAS": -272,
+      "TEN": 223
+     }
     },
     {
      "id": "g9",
@@ -1551,7 +2058,11 @@
      "winner": "ARI",
      "as": 38,
      "hs": 39,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "PHI": -218,
+      "ARI": 182
+     }
     },
     {
      "id": "g10",
@@ -1562,7 +2073,11 @@
      "winner": "DEN",
      "as": 10,
      "hs": 41,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "MIA": 820,
+      "DEN": -1380
+     }
     },
     {
      "id": "g11",
@@ -1573,7 +2088,11 @@
      "winner": "MIN",
      "as": 17,
      "hs": 30,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "CAR": 241,
+      "MIN": -296
+     }
     },
     {
      "id": "g12",
@@ -1584,7 +2103,11 @@
      "winner": "NE",
      "as": 24,
      "hs": 26,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "BUF": -514,
+      "NE": 393
+     }
     },
     {
      "id": "g13",
@@ -1595,7 +2118,11 @@
      "winner": "PIT",
      "as": 10,
      "hs": 13,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "HOU": -156,
+      "PIT": 132
+     }
     },
     {
      "id": "g14",
@@ -1606,7 +2133,11 @@
      "winner": "SEA",
      "as": 10,
      "hs": 36,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "DAL": 247,
+      "SEA": -304
+     }
     }
    ],
    "picks": {}
@@ -1629,7 +2160,11 @@
      "winner": "MIN",
      "as": 10,
      "hs": 9,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "MIN": -233,
+      "NE": 200
+     }
     },
     {
      "id": "g2",
@@ -1640,7 +2175,11 @@
      "winner": null,
      "as": null,
      "hs": null,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "TB": 114,
+      "BAL": -135
+     }
     },
     {
      "id": "g3",
@@ -1651,7 +2190,11 @@
      "winner": null,
      "as": null,
      "hs": null,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "NO": 212,
+      "CAR": -257
+     }
     },
     {
      "id": "g4",
@@ -1662,7 +2205,11 @@
      "winner": null,
      "as": null,
      "hs": null,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "ATL": 160,
+      "CLE": -177
+     }
     },
     {
      "id": "g5",
@@ -1673,7 +2220,11 @@
      "winner": null,
      "as": null,
      "hs": null,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "TEN": 452,
+      "DET": -610
+     }
     },
     {
      "id": "g6",
@@ -1684,7 +2235,11 @@
      "winner": null,
      "as": null,
      "hs": null,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "CHI": -2100,
+      "MIA": 1060
+     }
     },
     {
      "id": "g7",
@@ -1695,7 +2250,11 @@
      "winner": null,
      "as": null,
      "hs": null,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "DEN": -161,
+      "NYJ": 136
+     }
     },
     {
      "id": "g8",
@@ -1706,7 +2265,11 @@
      "winner": null,
      "as": null,
      "hs": null,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "IND": 148,
+      "PHI": -176
+     }
     },
     {
      "id": "g9",
@@ -1717,7 +2280,11 @@
      "winner": null,
      "as": null,
      "hs": null,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "HOU": -188,
+      "WAS": 158
+     }
     },
     {
      "id": "g10",
@@ -1728,7 +2295,11 @@
      "winner": null,
      "as": null,
      "hs": null,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "KC": -142,
+      "CIN": 120
+     }
     },
     {
      "id": "g11",
@@ -1739,7 +2310,11 @@
      "winner": null,
      "as": null,
      "hs": null,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "LAC": 150,
+      "LV": -178
+     }
     },
     {
      "id": "g12",
@@ -1750,7 +2325,11 @@
      "winner": null,
      "as": null,
      "hs": null,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "NYG": 238,
+      "SEA": -292
+     }
     },
     {
      "id": "g13",
@@ -1761,7 +2340,11 @@
      "winner": null,
      "as": null,
      "hs": null,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "LA": 221,
+      "SF": -269
+     }
     },
     {
      "id": "g14",
@@ -1772,7 +2355,11 @@
      "winner": null,
      "as": null,
      "hs": null,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "BUF": -146,
+      "GB": 123
+     }
     },
     {
      "id": "g15",
@@ -1783,7 +2370,11 @@
      "winner": null,
      "as": null,
      "hs": null,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "PIT": 216,
+      "JAC": -263
+     }
     }
    ],
    "picks": {}

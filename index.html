@@ -131,6 +131,8 @@ th,td{padding:10px 12px;text-align:right;border-top:1px solid var(--line);white-
 th{border-top:0;font:600 11px var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 th:first-child,td:first-child{text-align:left;white-space:normal;overflow-wrap:anywhere}
 td.big{font:800 20px var(--display)}
+td.money{white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:700}
+.mup{color:var(--good)}.mdn{color:var(--bad)}
 .wins{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
 .wins li{display:flex;gap:12px;align-items:baseline;padding:10px 12px;background:var(--surface);border:1px solid var(--line);border-radius:10px}
 .wins .wn{font:800 16px var(--display);text-transform:uppercase;color:var(--muted);flex:0 0 auto}
@@ -297,11 +299,22 @@ function standings(n){
   var winners=fin&&rows.length?rows.filter(function(r){return r.rank===1}).map(function(r){return r.name}):[];
   return {wk:wk,entries:entries,rows:rows,decided:decided,fin:fin,winners:winners};
 }
+/* "If you'd bet it": BET dollars on every pick at the game's moneyline (g.ml). Ties push. */
+var BET=100;
+function betResult(g,p){
+  if(!g.winner||!g.ml||!p||g.ml[p]==null)return null;
+  if(g.winner==="TIE")return 0;
+  var o=Number(g.ml[p]);
+  return g.winner===p?(o<0?BET*100/-o:BET*o/100):-BET;
+}
 function season(){
   var m={},ww=[];
   Object.keys(S.weeks).map(Number).sort(function(a,b){return a-b}).forEach(function(n){
     var st=standings(n);
-    st.rows.forEach(function(r){var k=nkey(r.name);var o=m[k]||(m[k]={name:r.name,c:0,x:0,wins:0});o.name=r.name;o.c+=r.c;o.x+=r.x});
+    st.rows.forEach(function(r){var k=nkey(r.name);var o=m[k]||(m[k]={name:r.name,c:0,x:0,wins:0,money:0,bets:0});o.name=r.name;o.c+=r.c;o.x+=r.x;
+      var e=st.entries[r.name]||{p:{}};
+      st.wk.games.forEach(function(g){var v=betResult(g,e.p[g.id]);if(v!==null){o.money+=v;o.bets++}});
+    });
     if(st.fin&&st.winners.length){st.winners.forEach(function(w){m[nkey(w)].wins++});ww.push({n:n,names:st.winners,c:st.rows[0].c,of:st.wk.games.length})}
   });
   var rows=Object.keys(m).map(function(k){return m[k]}).sort(function(a,b){return b.c-a.c||b.wins-a.wins||a.name.localeCompare(b.name)});
@@ -419,8 +432,10 @@ function viewSeason(){
   var s=season();
   var h='<div class="sechd"><h2>'+S.season+' season</h2></div>'+dbNotice();
   if(!s.rows.length)return h+'<div class="empty"><b>The table starts with the first picks</b>Every correct pick counts toward your season total, and each week’s winner banks a weekly win.</div>';
-  h+='<div class="tblwrap"><table><thead><tr><th scope="col">Player</th><th scope="col">Correct</th><th scope="col">Hit %</th><th scope="col">Wins</th></tr></thead><tbody>'+
-    s.rows.map(function(r){var d=r.c+r.x;return '<tr><td>'+esc(r.name)+(teamOf(r.name)?'<span class="tm-sub">'+esc(teamOf(r.name))+'</span>':'')+'</td><td class="big">'+r.c+'</td><td>'+(d?Math.round(r.c/d*100)+'%':'–')+'</td><td>'+r.wins+'</td></tr>'}).join("")+'</tbody></table></div>';
+  function money(r){if(!r.bets)return '–';var v=Math.round(r.money);return '<span class="'+(v>0?'mup':v<0?'mdn':'')+'">'+(v>0?'+':v<0?'−':'')+'$'+Math.abs(v).toLocaleString("en-US")+'</span>'}
+  h+='<div class="tblwrap"><table><thead><tr><th scope="col">Player</th><th scope="col">Correct</th><th scope="col">Hit %</th><th scope="col">Wins</th><th scope="col">$'+BET+'/pick</th></tr></thead><tbody>'+
+    s.rows.map(function(r){var d=r.c+r.x;return '<tr><td>'+esc(r.name)+(teamOf(r.name)?'<span class="tm-sub">'+esc(teamOf(r.name))+'</span>':'')+'</td><td class="big">'+r.c+'</td><td>'+(d?Math.round(r.c/d*100)+'%':'–')+'</td><td>'+r.wins+'</td><td class="money">'+money(r)+'</td></tr>'}).join("")+'</tbody></table></div>';
+  h+='<p class="note">$'+BET+'/pick: what you’d be up or down betting $'+BET+' on every pick at the moneyline. Ties push.</p>';
   h+='<h2 class="sec mt">Weekly winners</h2>';
   h+=s.ww.length?'<ul class="wins">'+s.ww.slice().reverse().map(function(w){return '<li><span class="wn">Week '+w.n+'</span><span>'+w.names.map(esc).join(" & ")+' · '+w.c+' of '+w.of+'</span></li>'}).join("")+'</ul>':'<p class="note">The first weekly winner gets crowned once every Week '+S.currentWeek+' game is final.</p>';
   h+='<p class="note joke">For extra prizes give Josh your social security number.</p>';
