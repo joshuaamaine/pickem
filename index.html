@@ -133,6 +133,15 @@ th:first-child,td:first-child{text-align:left;white-space:normal;overflow-wrap:a
 td.big{font:800 20px var(--display)}
 td.money{white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:700}
 .mup{color:var(--good)}.mdn{color:var(--bad)}
+.thsort{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:3px;font:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit;padding:6px 0;margin:-6px 0;-webkit-tap-highlight-color:transparent}
+.thsort.on{color:var(--ink)}
+.thsort:focus-visible{outline:2px solid var(--ink);outline-offset:2px;border-radius:4px}
+.thsort .arr{font-size:9px;min-width:9px}
+.tblwrap th:first-child,.tblwrap td:first-child{width:auto;min-width:5.5em;white-space:normal}
+.tblwrap th{letter-spacing:.03em}
+.tblwrap td:first-child,.tblwrap .tm-sub{overflow-wrap:normal;word-break:normal;hyphens:manual}
+.tblwrap th:not(:first-child),.tblwrap td:not(:first-child){padding-left:4px;padding-right:7px}
+.tblwrap th:last-child,.tblwrap td:last-child{padding-right:12px}
 .wins{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
 .wins li{display:flex;gap:12px;align-items:baseline;padding:10px 12px;background:var(--surface);border:1px solid var(--line);border-radius:10px}
 .wins .wn{font:800 16px var(--display);text-transform:uppercase;color:var(--muted);flex:0 0 auto}
@@ -428,13 +437,37 @@ function boardGame(g,entries){
   }
   return '<div class="gb">'+head+side(g.away)+side(g.home)+'</div>';
 }
+/* Season table sort: tap a stat heading to sort high-to-low, tap again to flip. */
+var seasonSort={k:"c",d:-1};
+var SEASON_COLS=[["c","Correct"],["pct","Hit %"],["wins","Wins"],["money","$"+BET]];
+function seasonVal(r,k){
+  if(k==="pct"){var d=r.c+r.x;return d?r.c/d:null}
+  if(k==="money")return r.bets?r.money:null;
+  return r[k];
+}
+function sortSeason(rows){
+  var k=seasonSort.k,d=seasonSort.d;
+  return rows.slice().sort(function(a,b){
+    var va=seasonVal(a,k),vb=seasonVal(b,k);
+    if(va===null&&vb!==null)return 1;
+    if(vb===null&&va!==null)return -1;
+    if(va!==vb)return d*(va-vb);
+    return b.c-a.c||b.wins-a.wins||a.name.localeCompare(b.name);
+  });
+}
+function seasonHead(){
+  return '<th scope="col">Player</th>'+SEASON_COLS.map(function(c){
+    var on=seasonSort.k===c[0],dir=on?(seasonSort.d<0?'descending':'ascending'):'none';
+    return '<th scope="col" aria-sort="'+dir+'"><button type="button" class="thsort'+(on?' on':'')+'" data-act="ssort" data-k="'+c[0]+'">'+esc(c[1])+'<span class="arr" aria-hidden="true">'+(on?(seasonSort.d<0?'▼':'▲'):'')+'</span></button></th>';
+  }).join("");
+}
 function viewSeason(){
   var s=season();
   var h='<div class="sechd"><h2>'+S.season+' season</h2></div>'+dbNotice();
   if(!s.rows.length)return h+'<div class="empty"><b>The table starts with the first picks</b>Every correct pick counts toward your season total, and each week’s winner banks a weekly win.</div>';
   function money(r){if(!r.bets)return '–';var v=Math.round(r.money);return '<span class="'+(v>0?'mup':v<0?'mdn':'')+'">'+(v>0?'+':v<0?'−':'')+'$'+Math.abs(v).toLocaleString("en-US")+'</span>'}
-  h+='<div class="tblwrap"><table><thead><tr><th scope="col">Player</th><th scope="col">Correct</th><th scope="col">Hit %</th><th scope="col">Wins</th><th scope="col">$'+BET+'/pick</th></tr></thead><tbody>'+
-    s.rows.map(function(r){var d=r.c+r.x;return '<tr><td>'+esc(r.name)+(teamOf(r.name)?'<span class="tm-sub">'+esc(teamOf(r.name))+'</span>':'')+'</td><td class="big">'+r.c+'</td><td>'+(d?Math.round(r.c/d*100)+'%':'–')+'</td><td>'+r.wins+'</td><td class="money">'+money(r)+'</td></tr>'}).join("")+'</tbody></table></div>';
+  h+='<div class="tblwrap"><table><thead><tr>'+seasonHead()+'</tr></thead><tbody>'+
+    sortSeason(s.rows).map(function(r){var d=r.c+r.x;return '<tr><td>'+esc(r.name)+(teamOf(r.name)?'<span class="tm-sub">'+esc(teamOf(r.name))+'</span>':'')+'</td><td class="big">'+r.c+'</td><td>'+(d?Math.round(r.c/d*100)+'%':'–')+'</td><td>'+r.wins+'</td><td class="money">'+money(r)+'</td></tr>'}).join("")+'</tbody></table></div>';
   h+='<p class="note">$'+BET+'/pick: what you’d be up or down betting $'+BET+' on every pick at the moneyline. Ties push.</p>';
   h+='<h2 class="sec mt">Weekly winners</h2>';
   h+=s.ww.length?'<ul class="wins">'+s.ww.slice().reverse().map(function(w){return '<li><span class="wn">Week '+w.n+'</span><span>'+w.names.map(esc).join(" & ")+' · '+w.c+' of '+w.of+'</span></li>'}).join("")+'</ul>':'<p class="note">The first weekly winner gets crowned once every Week '+S.currentWeek+' game is final.</p>';
@@ -545,6 +578,7 @@ app.addEventListener("click",function(e){
   else if(act==="copy-again"){if(sheet){sheet.copied=null;copyText(sheet.text);renderLayer()}}
   else if(act==="close"){sheet=null;renderLayer()}
   else if(act==="bw"){boardWeek=Number(b.dataset.w);openPlayer=null;renderView()}
+  else if(act==="ssort"){var sk=b.dataset.k;seasonSort=seasonSort.k===sk?{k:sk,d:-seasonSort.d}:{k:sk,d:-1};renderView();var sb=app.querySelector('.thsort[data-k="'+sk+'"]');if(sb)sb.focus({preventScroll:true})}
   else if(act==="who"){var wn=b.dataset.n;openPlayer=openPlayer===wn?null:wn;renderView();var ob=app.querySelector('.lb-row[aria-expanded="true"]');if(ob)ob.focus({preventScroll:true})}
 });
 app.addEventListener("input",function(e){
