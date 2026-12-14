@@ -5,7 +5,7 @@
  "league": [
   {
    "name": "Josh Maine",
-   "team": "Mario wipes my ass too"
+   "team": "Initiate Victim #6 Protocol"
   },
   {
    "name": "Patrick Brown",
@@ -21,7 +21,7 @@
   },
   {
    "name": "Mario Sevilla",
-   "team": "I Wipe My Own Ass"
+   "team": "Hail To The King"
   },
   {
    "name": "Candice Brown",
@@ -2172,9 +2172,9 @@
      "home": "BAL",
      "kickoff": "2026-12-13T18:00:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "TB",
+     "as": 33,
+     "hs": 32,
      "fid": null,
      "ml": {
       "TB": 114,
@@ -2187,9 +2187,9 @@
      "home": "CAR",
      "kickoff": "2026-12-13T18:00:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "CAR",
+     "as": 35,
+     "hs": 52,
      "fid": null,
      "ml": {
       "NO": 212,
@@ -2202,9 +2202,9 @@
      "home": "CLE",
      "kickoff": "2026-12-13T18:00:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "CLE",
+     "as": 13,
+     "hs": 27,
      "fid": null,
      "ml": {
       "ATL": 160,
@@ -2217,9 +2217,9 @@
      "home": "DET",
      "kickoff": "2026-12-13T18:00:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "DET",
+     "as": 24,
+     "hs": 31,
      "fid": null,
      "ml": {
       "TEN": 452,
@@ -2232,9 +2232,9 @@
      "home": "MIA",
      "kickoff": "2026-12-13T18:00:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "CHI",
+     "as": 29,
+     "hs": 23,
      "fid": null,
      "ml": {
       "CHI": -2100,
@@ -2247,9 +2247,9 @@
      "home": "NYJ",
      "kickoff": "2026-12-13T18:00:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "DEN",
+     "as": 24,
+     "hs": 22,
      "fid": null,
      "ml": {
       "DEN": -161,
@@ -2262,9 +2262,9 @@
      "home": "PHI",
      "kickoff": "2026-12-13T18:00:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "IND",
+     "as": 27,
+     "hs": 0,
      "fid": null,
      "ml": {
       "IND": 148,
@@ -2277,9 +2277,9 @@
      "home": "WAS",
      "kickoff": "2026-12-13T18:00:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "WAS",
+     "as": 19,
+     "hs": 22,
      "fid": null,
      "ml": {
       "HOU": -188,
@@ -2292,9 +2292,9 @@
      "home": "CIN",
      "kickoff": "2026-12-13T18:00:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "CIN",
+     "as": 20,
+     "hs": 30,
      "fid": null,
      "ml": {
       "KC": -142,
@@ -2307,9 +2307,9 @@
      "home": "LV",
      "kickoff": "2026-12-13T21:05:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "LAC",
+     "as": 41,
+     "hs": 18,
      "fid": null,
      "ml": {
       "LAC": 150,
@@ -2322,9 +2322,9 @@
      "home": "SEA",
      "kickoff": "2026-12-13T21:25:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "SEA",
+     "as": 10,
+     "hs": 38,
      "fid": null,
      "ml": {
       "NYG": 238,
@@ -2337,9 +2337,9 @@
      "home": "SF",
      "kickoff": "2026-12-13T21:25:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "SF",
+     "as": 12,
+     "hs": 27,
      "fid": null,
      "ml": {
       "LA": 221,
