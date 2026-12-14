@@ -2352,9 +2352,9 @@
      "home": "GB",
      "kickoff": "2026-12-14T01:20:00Z",
      "slot": "SNF",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "BUF",
+     "as": 40,
+     "hs": 37,
      "fid": null,
      "ml": {
       "BUF": -146,
