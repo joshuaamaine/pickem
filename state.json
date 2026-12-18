@@ -2562,7 +2562,14 @@
      "fid": null
     }
    ],
-   "picks": {}
+   "picks": {
+    "Mario Sevilla": {
+     "p": {
+      "g1": "SF"
+     },
+     "tb": null
+    }
+   }
   }
  }
 }
