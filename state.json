@@ -2391,9 +2391,9 @@
      "home": "LAC",
      "kickoff": "2026-12-18T01:15:00Z",
      "slot": "TNF",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "SF",
+     "as": 31,
+     "hs": 21,
      "fid": null
     },
     {
