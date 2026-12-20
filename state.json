@@ -2402,9 +2402,9 @@
      "home": "PHI",
      "kickoff": "2026-12-19T22:00:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "SEA",
+     "as": 25,
+     "hs": 17,
      "fid": null
     },
     {
@@ -2413,9 +2413,9 @@
      "home": "BUF",
      "kickoff": "2026-12-20T01:20:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "BUF",
+     "as": 28,
+     "hs": 34,
      "fid": null
     },
     {
