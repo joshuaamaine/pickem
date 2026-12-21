@@ -5,7 +5,7 @@
  "league": [
   {
    "name": "Josh Maine",
-   "team": "Initiate Victim #6 Protocol"
+   "team": "The Buffalo Bills Experience"
   },
   {
    "name": "Patrick Brown",
@@ -2394,7 +2394,12 @@
      "winner": "SF",
      "as": 31,
      "hs": 21,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "SF": -517,
+      "LAC": 392
+     },
+     "mlEst": true
     },
     {
      "id": "g2",
@@ -2405,7 +2410,12 @@
      "winner": "SEA",
      "as": 25,
      "hs": 17,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "SEA": -613,
+      "PHI": 452
+     },
+     "mlEst": true
     },
     {
      "id": "g3",
@@ -2416,7 +2426,12 @@
      "winner": "BUF",
      "as": 28,
      "hs": 34,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "CHI": 130,
+      "BUF": -154
+     },
+     "mlEst": true
     },
     {
      "id": "g4",
@@ -2424,10 +2439,14 @@
      "home": "CAR",
      "kickoff": "2026-12-20T18:00:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
-     "fid": null
+     "winner": "CAR",
+     "as": 20,
+     "hs": 45,
+     "fid": null,
+     "ml": {
+      "CIN": -206,
+      "CAR": 172
+     }
     },
     {
      "id": "g5",
@@ -2435,10 +2454,14 @@
      "home": "GB",
      "kickoff": "2026-12-20T18:00:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
-     "fid": null
+     "winner": "GB",
+     "as": 7,
+     "hs": 28,
+     "fid": null,
+     "ml": {
+      "MIA": 660,
+      "GB": -1000
+     }
     },
     {
      "id": "g6",
@@ -2446,10 +2469,14 @@
      "home": "HOU",
      "kickoff": "2026-12-20T18:00:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
-     "fid": null
+     "winner": "JAC",
+     "as": 16,
+     "hs": 10,
+     "fid": null,
+     "ml": {
+      "JAC": -152,
+      "HOU": 128
+     }
     },
     {
      "id": "g7",
@@ -2457,10 +2484,14 @@
      "home": "NYG",
      "kickoff": "2026-12-20T18:00:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
-     "fid": null
+     "winner": "NYG",
+     "as": 13,
+     "hs": 21,
+     "fid": null,
+     "ml": {
+      "CLE": 124,
+      "NYG": -147
+     }
     },
     {
      "id": "g8",
@@ -2468,10 +2499,14 @@
      "home": "PIT",
      "kickoff": "2026-12-20T18:00:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
-     "fid": null
+     "winner": "TIE",
+     "as": 13,
+     "hs": 13,
+     "fid": null,
+     "ml": {
+      "BAL": 132,
+      "PIT": -156
+     }
     },
     {
      "id": "g9",
@@ -2479,10 +2514,14 @@
      "home": "TB",
      "kickoff": "2026-12-20T18:00:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
-     "fid": null
+     "winner": "NO",
+     "as": 32,
+     "hs": 20,
+     "fid": null,
+     "ml": {
+      "NO": 250,
+      "TB": -307
+     }
     },
     {
      "id": "g10",
@@ -2490,10 +2529,14 @@
      "home": "TEN",
      "kickoff": "2026-12-20T18:00:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
-     "fid": null
+     "winner": "TEN",
+     "as": 14,
+     "hs": 20,
+     "fid": null,
+     "ml": {
+      "IND": -107,
+      "TEN": -111
+     }
     },
     {
      "id": "g11",
@@ -2501,10 +2544,14 @@
      "home": "WAS",
      "kickoff": "2026-12-20T18:00:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
-     "fid": null
+     "winner": "ATL",
+     "as": 22,
+     "hs": 21,
+     "fid": null,
+     "ml": {
+      "ATL": 219,
+      "WAS": -267
+     }
     },
     {
      "id": "g12",
@@ -2512,10 +2559,14 @@
      "home": "ARI",
      "kickoff": "2026-12-20T21:05:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
-     "fid": null
+     "winner": "NYJ",
+     "as": 35,
+     "hs": 14,
+     "fid": null,
+     "ml": {
+      "NYJ": -186,
+      "ARI": 156
+     }
     },
     {
      "id": "g13",
@@ -2523,10 +2574,14 @@
      "home": "LA",
      "kickoff": "2026-12-20T21:25:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
-     "fid": null
+     "winner": "LA",
+     "as": 23,
+     "hs": 30,
+     "fid": null,
+     "ml": {
+      "DAL": 177,
+      "LA": -212
+     }
     },
     {
      "id": "g14",
@@ -2534,10 +2589,14 @@
      "home": "LV",
      "kickoff": "2026-12-20T21:25:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
-     "fid": null
+     "winner": "DEN",
+     "as": 31,
+     "hs": 30,
+     "fid": null,
+     "ml": {
+      "DEN": -271,
+      "LV": 223
+     }
     },
     {
      "id": "g15",
@@ -2548,7 +2607,11 @@
      "winner": null,
      "as": null,
      "hs": null,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "DET": 154,
+      "MIN": -184
+     }
     },
     {
      "id": "g16",
@@ -2559,7 +2622,11 @@
      "winner": null,
      "as": null,
      "hs": null,
-     "fid": null
+     "fid": null,
+     "ml": {
+      "NE": 451,
+      "KC": -610
+     }
     }
    ],
    "picks": {
