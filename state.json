@@ -2604,9 +2604,9 @@
      "home": "MIN",
      "kickoff": "2026-12-21T01:20:00Z",
      "slot": "SNF",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "DET",
+     "as": 27,
+     "hs": 24,
      "fid": null,
      "ml": {
       "DET": 154,
