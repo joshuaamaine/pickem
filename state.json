@@ -1,7 +1,7 @@
 {
  "v": 1,
  "season": 2026,
- "currentWeek": 15,
+ "currentWeek": 16,
  "league": [
   {
    "name": "Josh Maine",
@@ -2383,7 +2383,7 @@
    "week": 15,
    "byes": [],
    "tiebreaker": "g16",
-   "mnfTotal": null,
+   "mnfTotal": 43,
    "games": [
     {
      "id": "g1",
@@ -2619,9 +2619,9 @@
      "home": "KC",
      "kickoff": "2026-12-22T01:15:00Z",
      "slot": "MNF",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "NE",
+     "as": 23,
+     "hs": 20,
      "fid": null,
      "ml": {
       "NE": 451,
@@ -2637,6 +2637,191 @@
      "tb": null
     }
    }
+  },
+  "16": {
+   "week": 16,
+   "byes": [],
+   "tiebreaker": "g16",
+   "mnfTotal": null,
+   "games": [
+    {
+     "id": "g1",
+     "away": "HOU",
+     "home": "PHI",
+     "kickoff": "2026-12-25T01:15:00Z",
+     "slot": "TNF",
+     "winner": null,
+     "as": null,
+     "hs": null,
+     "fid": null
+    },
+    {
+     "id": "g2",
+     "away": "GB",
+     "home": "CHI",
+     "kickoff": "2026-12-25T18:00:00Z",
+     "slot": "",
+     "winner": null,
+     "as": null,
+     "hs": null,
+     "fid": null
+    },
+    {
+     "id": "g3",
+     "away": "BUF",
+     "home": "DEN",
+     "kickoff": "2026-12-25T21:30:00Z",
+     "slot": "",
+     "winner": null,
+     "as": null,
+     "hs": null,
+     "fid": null
+    },
+    {
+     "id": "g4",
+     "away": "LA",
+     "home": "SEA",
+     "kickoff": "2026-12-26T01:15:00Z",
+     "slot": "",
+     "winner": null,
+     "as": null,
+     "hs": null,
+     "fid": null
+    },
+    {
+     "id": "g5",
+     "away": "CIN",
+     "home": "IND",
+     "kickoff": "2026-12-26T21:30:00Z",
+     "slot": "",
+     "winner": null,
+     "as": null,
+     "hs": null,
+     "fid": null
+    },
+    {
+     "id": "g6",
+     "away": "WAS",
+     "home": "MIN",
+     "kickoff": "2026-12-27T01:00:00Z",
+     "slot": "",
+     "winner": null,
+     "as": null,
+     "hs": null,
+     "fid": null
+    },
+    {
+     "id": "g7",
+     "away": "TB",
+     "home": "ATL",
+     "kickoff": "2026-12-27T18:00:00Z",
+     "slot": "",
+     "winner": null,
+     "as": null,
+     "hs": null,
+     "fid": null
+    },
+    {
+     "id": "g8",
+     "away": "CAR",
+     "home": "PIT",
+     "kickoff": "2026-12-27T18:00:00Z",
+     "slot": "",
+     "winner": null,
+     "as": null,
+     "hs": null,
+     "fid": null
+    },
+    {
+     "id": "g9",
+     "away": "CLE",
+     "home": "BAL",
+     "kickoff": "2026-12-27T18:00:00Z",
+     "slot": "",
+     "winner": null,
+     "as": null,
+     "hs": null,
+     "fid": null
+    },
+    {
+     "id": "g10",
+     "away": "LAC",
+     "home": "MIA",
+     "kickoff": "2026-12-27T18:00:00Z",
+     "slot": "",
+     "winner": null,
+     "as": null,
+     "hs": null,
+     "fid": null
+    },
+    {
+     "id": "g11",
+     "away": "ARI",
+     "home": "NO",
+     "kickoff": "2026-12-27T18:00:00Z",
+     "slot": "",
+     "winner": null,
+     "as": null,
+     "hs": null,
+     "fid": null
+    },
+    {
+     "id": "g12",
+     "away": "NE",
+     "home": "NYJ",
+     "kickoff": "2026-12-27T18:00:00Z",
+     "slot": "",
+     "winner": null,
+     "as": null,
+     "hs": null,
+     "fid": null
+    },
+    {
+     "id": "g13",
+     "away": "TEN",
+     "home": "LV",
+     "kickoff": "2026-12-27T21:05:00Z",
+     "slot": "",
+     "winner": null,
+     "as": null,
+     "hs": null,
+     "fid": null
+    },
+    {
+     "id": "g14",
+     "away": "SF",
+     "home": "KC",
+     "kickoff": "2026-12-27T21:25:00Z",
+     "slot": "",
+     "winner": null,
+     "as": null,
+     "hs": null,
+     "fid": null
+    },
+    {
+     "id": "g15",
+     "away": "JAC",
+     "home": "DAL",
+     "kickoff": "2026-12-28T01:20:00Z",
+     "slot": "SNF",
+     "winner": null,
+     "as": null,
+     "hs": null,
+     "fid": null
+    },
+    {
+     "id": "g16",
+     "away": "NYG",
+     "home": "DET",
+     "kickoff": "2026-12-29T01:15:00Z",
+     "slot": "MNF",
+     "winner": null,
+     "as": null,
+     "hs": null,
+     "fid": null
+    }
+   ],
+   "picks": {}
   }
  }
 }
