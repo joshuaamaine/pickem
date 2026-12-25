@@ -2650,9 +2650,9 @@
      "home": "PHI",
      "kickoff": "2026-12-25T01:15:00Z",
      "slot": "TNF",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "HOU",
+     "as": 17,
+     "hs": 13,
      "fid": null
     },
     {
