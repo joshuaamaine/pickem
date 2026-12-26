@@ -2661,9 +2661,9 @@
      "home": "CHI",
      "kickoff": "2026-12-25T18:00:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "CHI",
+     "as": 19,
+     "hs": 21,
      "fid": null
     },
     {
@@ -2672,9 +2672,9 @@
      "home": "DEN",
      "kickoff": "2026-12-25T21:30:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "BUF",
+     "as": 24,
+     "hs": 20,
      "fid": null
     },
     {
@@ -2683,9 +2683,9 @@
      "home": "SEA",
      "kickoff": "2026-12-26T01:15:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "SEA",
+     "as": 13,
+     "hs": 20,
      "fid": null
     },
     {
