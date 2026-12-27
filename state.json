@@ -2694,9 +2694,9 @@
      "home": "IND",
      "kickoff": "2026-12-26T21:30:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "CIN",
+     "as": 41,
+     "hs": 23,
      "fid": null
     },
     {
@@ -2705,9 +2705,9 @@
      "home": "MIN",
      "kickoff": "2026-12-27T01:00:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "WAS",
+     "as": 17,
+     "hs": 10,
      "fid": null
     },
     {
