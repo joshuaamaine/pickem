@@ -2716,9 +2716,9 @@
      "home": "ATL",
      "kickoff": "2026-12-27T18:00:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "TB",
+     "as": 26,
+     "hs": 9,
      "fid": null
     },
     {
@@ -2727,9 +2727,9 @@
      "home": "PIT",
      "kickoff": "2026-12-27T18:00:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "CAR",
+     "as": 16,
+     "hs": 6,
      "fid": null
     },
     {
@@ -2738,9 +2738,9 @@
      "home": "BAL",
      "kickoff": "2026-12-27T18:00:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "BAL",
+     "as": 20,
+     "hs": 23,
      "fid": null
     },
     {
@@ -2749,9 +2749,9 @@
      "home": "MIA",
      "kickoff": "2026-12-27T18:00:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "LAC",
+     "as": 22,
+     "hs": 20,
      "fid": null
     },
     {
@@ -2760,9 +2760,9 @@
      "home": "NO",
      "kickoff": "2026-12-27T18:00:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "NO",
+     "as": 16,
+     "hs": 41,
      "fid": null
     },
     {
@@ -2771,9 +2771,9 @@
      "home": "NYJ",
      "kickoff": "2026-12-27T18:00:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "NYJ",
+     "as": 0,
+     "hs": 34,
      "fid": null
     },
     {
@@ -2782,9 +2782,9 @@
      "home": "LV",
      "kickoff": "2026-12-27T21:05:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "LV",
+     "as": 10,
+     "hs": 16,
      "fid": null
     },
     {
@@ -2793,9 +2793,9 @@
      "home": "KC",
      "kickoff": "2026-12-27T21:25:00Z",
      "slot": "",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "KC",
+     "as": 9,
+     "hs": 20,
      "fid": null
     },
     {
@@ -2804,9 +2804,9 @@
      "home": "DAL",
      "kickoff": "2026-12-28T01:20:00Z",
      "slot": "SNF",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "JAC",
+     "as": 30,
+     "hs": 24,
      "fid": null
     },
     {
