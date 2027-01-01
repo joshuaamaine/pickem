@@ -2905,9 +2905,9 @@
      "home": "CIN",
      "kickoff": "2027-01-01T01:15:00Z",
      "slot": "TNF",
-     "winner": null,
-     "as": null,
-     "hs": null,
+     "winner": "CIN",
+     "as": 30,
+     "hs": 37,
      "fid": null
     },
     {
